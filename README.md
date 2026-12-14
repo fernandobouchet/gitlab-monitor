@@ -4,7 +4,7 @@ Read-only GNOME Shell extension for monitoring activity, merge requests, and pip
 
 ## Features
 
-For GNOME Shell 50:
+For GNOME Shell 50 and 51:
 
 - Authentication reused from GitLab CLI (`glab`).
 - Selection of up to ten projects.
@@ -17,7 +17,7 @@ For GNOME Shell 50:
 
 ## Requirements
 
-- GNOME Shell 50.
+- GNOME Shell 50 or 51.
 - [GitLab CLI (`glab`)](https://gitlab.com/gitlab-org/cli#installation).
 - A `glab` session for GitLab.com or GitLab Self-Managed.
 
